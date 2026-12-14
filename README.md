@@ -3,6 +3,8 @@
 Instaladores do **Sped XML**, da SPED Consultoria e Contabilidade: baixa em lote os XML
 guardados no Cofre da SIEG (NF-e, NFC-e, CT-e e NFS-e).
 
+A partir da versão 2.1, o programa mostra o botão **Atualizar** quando sai uma novidade.
+
 ## Como instalar ou atualizar
 
 1. Abra a [versão mais recente](../../releases/latest) e baixe o arquivo `.exe`.
